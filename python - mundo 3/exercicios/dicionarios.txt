@@ -1,0 +1,12 @@
+Dicionários são listas organizadas com tuplas, onde temos uma chave e um valor.
+utilizamos {   } para criar dicionários e salvamos os dados separados com : e cada tupla é separada por vírgula.
+filme = {
+        'titulo': "star wars",
+        'ano': 1977,
+        'diretor': "George Lucas"
+        }
+
+print(filme.values()) --> mostra todos os valores
+print(filme.keys()) ----> mostra todas as chaves
+print(filme.items()) ---> mostra todos os itens
+
