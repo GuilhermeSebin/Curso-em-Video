@@ -1,0 +1,5 @@
+Guilherme; 37
+Stela; 32
+Lamia; 10
+Luna; 9
+Boru; 8
